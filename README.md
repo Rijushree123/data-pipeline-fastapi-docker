@@ -1,21 +1,71 @@
-# Backend Developer Assessment
+# 🚀 Data Ingestion Pipeline (FastAPI + PostgreSQL + Docker)
 
-## Setup Instructions
-1. Install Docker
-2. Run:
-   docker-compose up -d
+## 📌 Overview
 
-## APIs
+This project is a microservices-based data pipeline that:
 
-Flask:
-http://localhost:5000/api/customers
+* Fetches customer data from a mock API
+* Stores it in PostgreSQL
+* Provides paginated APIs to retrieve data
 
-FastAPI:
+---
+
+## 🛠️ Tech Stack
+
+* FastAPI
+* PostgreSQL
+* Docker & Docker Compose
+* SQLAlchemy
+
+---
+
+## 🧩 Architecture
+
+* **Mock Server** → Simulates external API
+* **Pipeline Service** → Fetches & stores data
+* **PostgreSQL** → Database
+
+---
+
+## ⚙️ Setup Instructions
+
+```bash
+docker-compose up --build
+```
+
+---
+
+## 🔗 API Endpoints
+
+### 1. Ingest Data
+
 POST /api/ingest
-GET /api/customers
 
-## Tech Stack
-- Flask
-- FastAPI
-- PostgreSQL
-- Docker
+### 2. Get Customers
+
+GET /api/customers?page=1&limit=5
+
+---
+
+## 🧪 Testing
+
+Use Postman to:
+
+1. Call ingest API
+2. Fetch stored data
+
+---
+
+## 💡 Key Features
+
+* Dockerized microservices
+* Health check for DB readiness
+* Clean REST APIs
+* Pagination support
+
+---
+
+## 👩‍💻 Author
+
+Rijushree Guha
+GitHub: https://github.com/Rijushree123
